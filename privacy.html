@@ -1,0 +1,197 @@
+
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Adatkezelési tájékoztató | DailyChoice</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">DailyChoice</a>
+
+      <button class="menu-toggle" id="menu-toggle"
+              aria-label="Menü megnyitása" aria-expanded="false">☰</button>
+
+      <nav class="main-nav" id="main-nav">
+        <a href="index.html">Kezdőlap</a>
+        <a href="products.html">Termékek</a>
+        <a href="categories.html">Kategóriák</a>
+        <a href="about.html">Rólunk</a>
+        <a href="cart.html">Kosár (<span id="cart-count">0</span>)</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="privacy-hero">
+      <div class="container">
+        <p class="eyebrow">DAILYCHOICE</p>
+        <h1>Adatkezelési tájékoztató</h1>
+        <p>
+          Az alábbi tájékoztató bemutatja, hogy a DailyChoice
+          bemutató webshop milyen adatokat kér be, és azokat
+          hogyan kezeli a rendelési folyamat során.
+        </p>
+        <span class="privacy-updated">Utolsó frissítés: 2026. november 29.</span>
+      </div>
+    </section>
+
+    <section class="privacy-section">
+      <div class="container privacy-content">
+
+        <div class="privacy-notice">
+          <strong>Fontos tudnivaló</strong>
+          <p>
+            A DailyChoice oktatási célú, demonstrációs webshop.
+            Nem működik valódi kereskedelmi szolgáltatásként.
+            A tájékoztató a projektben megvalósított adatkezelési
+            folyamatot ismerteti, és nem helyettesíti egy éles
+            webáruház jogilag ellenőrzött adatkezelési dokumentációját.
+          </p>
+        </div>
+
+        <section class="privacy-block">
+          <h2>1. A kezelt adatok köre</h2>
+          <p>
+            A rendelési folyamat során a rendszer az alábbi
+            vásárlói és szállítási adatokat kéri be:
+          </p>
+          <ul>
+            <li>Teljes név</li>
+            <li>E-mail-cím</li>
+            <li>Telefonszám</li>
+            <li>Irányítószám</li>
+            <li>Település</li>
+            <li>Közterület neve</li>
+            <li>Házszám</li>
+          </ul>
+          <p>
+            Opcionálisan emelet/ajtó és legfeljebb 500 karakter
+            hosszúságú rendelési megjegyzés is megadható.
+          </p>
+        </section>
+
+        <section class="privacy-block">
+          <h2>2. Az adatkezelés célja</h2>
+          <p>
+            A megadott adatok felhasználásának célja a bemutató
+            rendelési folyamat működtetése, a rendelési összesítő
+            elkészítése és a sikeres rendelés adatainak megjelenítése.
+          </p>
+          <p>
+            A vásárlói adatok a rendelési űrlapon, majd az
+            ellenőrző oldalon jelennek meg. Sikeres véglegesítés
+            esetén a rendelés adatai a visszaigazoló oldalon is
+            megtekinthetők.
+          </p>
+        </section>
+
+        <section class="privacy-block">
+          <h2>3. Az adatok tárolása</h2>
+          <p>
+            A webshop a böngésző helyi tárolási lehetőségeit használja.
+            A még le nem adott rendelés személyes adatai a
+            munkamenet-tárolóban (sessionStorage) maradnak meg.
+            Ez lehetővé teszi, hogy az adatok oldalfrissítés és
+            a rendelési folyamaton belüli visszalépés után is
+            elérhetők legyenek.
+          </p>
+          <p>
+            A befejezetlen rendelés személyes adatai a böngésző
+            munkamenetének lezárásakor törlődnek.
+          </p>
+          <p>
+            A sikeresen véglegesített rendelés adatai tartósan
+            a böngésző helyi tárhelyére (localStorage) kerülnek.
+            A kosár tartalma és a készletadatok szintén a helyi
+            tárhelyen tárolódnak.
+          </p>
+        </section>
+
+        <section class="privacy-block">
+          <h2>4. A rendelésben tárolt adatok</h2>
+          <p>
+            Sikeres rendelés esetén a rendszer elmenti többek között:
+          </p>
+          <ul>
+            <li>A rendelési azonosítót</li>
+            <li>A rendelés dátumát és időpontját</li>
+            <li>A vásárló megadott adatait</li>
+            <li>A rendelt termékeket és mennyiségeket</li>
+            <li>Az egységárakat és részösszegeket</li>
+            <li>A rendelés végösszegét</li>
+          </ul>
+          <p>
+            A bemutató alkalmazás nem tartalmaz külön
+            rendeléselőzmény-oldalt. A legutóbbi rendelés a
+            visszaigazoló oldalon jeleníthető meg.
+          </p>
+        </section>
+
+        <section class="privacy-block">
+          <h2>5. Adattovábbítás és külső szolgáltatások</h2>
+          <p>
+            A projekt jelenlegi működésében nem történik
+            adattovábbítás futárszolgálat, fizetési szolgáltató
+            vagy más külső kereskedelmi szolgáltató részére.
+          </p>
+          <p>
+            A rendszer nem küld rendelési visszaigazoló e-mailt,
+            nem végez valódi fizetést, és nem állít ki számlát.
+          </p>
+        </section>
+
+        <section class="privacy-block">
+          <h2>6. Az adatok törlése</h2>
+          <p>
+            A még le nem adott rendelés adatai a böngésző
+            munkamenetének lezárásakor törlődnek.
+          </p>
+          <p>
+            A véglegesített rendelés adatai a böngésző helyi
+            tárhelyén maradnak. A bemutató alkalmazás nem biztosít
+            külön rendeléstörlési vagy rendelésmódosítási funkciót.
+            A helyi tároló tartalma a böngésző beállításaiban
+            törölhető, de ez a webshop működéséhez szükséges
+            kosár- és készletadatokat is érintheti.
+          </p>
+        </section>
+
+        <section class="privacy-block">
+          <h2>7. A bemutató alkalmazás korlátai</h2>
+          <p>
+            A DailyChoice oktatási célú projekt. Nem valós
+            megrendelések teljesítésére szolgál, és nem kapcsolódik
+            tényleges fizetési, számlázási vagy szállítási folyamathoz.
+          </p>
+          <p>
+            A rendszerben megadott adatok a használt böngésző
+            helyi tárolási környezetében kezelődnek. A projekt
+            nem valósít meg külön felhasználói regisztrációt,
+            bejelentkezést vagy szerveroldali rendeléskezelést.
+          </p>
+        </section>
+
+        <div class="privacy-back">
+          <a href="index.html" class="primary-button">Vissza a kezdőlapra</a>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 DailyChoice – Tudatos választás, minden nap.</p>
+      <a href="privacy.html">Adatkezelési tájékoztató</a>
+    </div>
+  </footer>
+
+  <script src="js/products.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>

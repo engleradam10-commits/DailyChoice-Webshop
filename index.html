@@ -1,0 +1,111 @@
+
+
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DailyChoice – Tudatos választás, minden nap</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">DailyChoice</a>
+
+      <button class="menu-toggle" id="menu-toggle"
+              aria-label="Menü megnyitása" aria-expanded="false">☰</button>
+
+      <nav class="main-nav" id="main-nav">
+        <a href="index.html" class="active">Kezdőlap</a>
+        <a href="products.html">Termékek</a>
+        <a href="categories.html">Kategóriák</a>
+        <a href="about.html">Rólunk</a>
+        <a href="cart.html">Kosár (<span id="cart-count">0</span>)</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="home-hero">
+      <div class="container home-hero-inner">
+        <div class="home-hero-content">
+          <p class="eyebrow">ÜDVÖZLÜNK A DAILYCHOICE OLDALÁN!</p>
+          <h1>Tudatos választás,<br>minden nap.</h1>
+          <p>
+            Fedezd fel táplálékkiegészítőinket és különleges étrendhez
+            illeszkedő termékeinket, és találd meg a számodra megfelelő
+            választást!
+          </p>
+          <a href="products.html" class="primary-button">Termékek megtekintése</a>
+        </div>
+
+        <div class="home-hero-decoration" aria-hidden="true">
+          <span>DC</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="home-benefits">
+      <div class="container home-benefits-grid">
+        <div class="home-benefit">
+          <strong>25 termék</strong>
+          <span>Változatos kínálat</span>
+        </div>
+        <div class="home-benefit">
+          <strong>5 kategória</strong>
+          <span>Könnyű böngészés</span>
+        </div>
+        <div class="home-benefit">
+          <strong>Ingyenes szállítás</strong>
+          <span>Magyarország területén</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="home-products-section">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">VÁLOGATÁS NEKED</p>
+            <h2>Fedezd fel termékeinket!</h2>
+            <p>Válogatás kínálatunk négy véletlenszerű termékéből.</p>
+          </div>
+          <a href="products.html" class="text-link">Összes termék →</a>
+        </div>
+
+        <div id="home-products" class="home-products-grid">
+          <p>Termékek betöltése...</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="home-category-section">
+      <div class="container home-category-content">
+        <div>
+          <p class="eyebrow">TALÁLD MEG A NEKED VALÓT</p>
+          <h2>Böngéssz kategóriáink között!</h2>
+          <p>
+            Legyen szó fehérjeporról, vitaminokról, kreatinról,
+            snackekről vagy speciális étrendű termékekről,
+            nálunk többféle lehetőség közül választhatsz.
+          </p>
+        </div>
+        <a href="categories.html" class="primary-button">Kategóriák megtekintése</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 DailyChoice – Tudatos választás, minden nap.</p>
+      <a href="privacy.html">Adatkezelési tájékoztató</a>
+    </div>
+  </footer>
+
+  <script src="js/products.js" defer></script>
+  <script src="js/app.js" defer></script>
+  <script src="js/home.js" defer></script>
+</body>
+</html>

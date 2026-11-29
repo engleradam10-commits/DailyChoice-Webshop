@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kosár | DailyChoice</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">DailyChoice</a>
+
+      <button class="menu-toggle" id="menu-toggle"
+              aria-label="Menü megnyitása" aria-expanded="false">☰</button>
+
+      <nav class="main-nav" id="main-nav">
+        <a href="index.html">Kezdőlap</a>
+        <a href="products.html">Termékek</a>
+        <a href="categories.html">Kategóriák</a>
+        <a href="about.html">Rólunk</a>
+        <a href="cart.html" class="active">
+          Kosár (<span id="cart-count">0</span>)
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container cart-page">
+    <div class="page-heading">
+      <p class="eyebrow">VÁSÁRLÁS</p>
+      <h1>Bevásárlókosár</h1>
+      <p>Ellenőrizd a termékeket és a mennyiségeket rendelés előtt.</p>
+    </div>
+
+    <div id="cart-empty" class="cart-empty" hidden>
+      <div class="empty-cart-icon">🛒</div>
+      <h2>A kosarad jelenleg üres</h2>
+      <p>Válogass termékeink közül, és helyezd őket a kosaradba!</p>
+      <a href="products.html" class="primary-button">Termékek böngészése</a>
+    </div>
+
+    <div id="cart-content" class="cart-layout" hidden>
+      <section class="cart-items-section">
+        <div class="cart-section-heading">
+          <h2>Kosár tartalma</h2>
+          <button id="clear-cart" class="text-button" type="button">
+            Kosár ürítése
+          </button>
+        </div>
+
+        <div id="cart-items"></div>
+        <p id="cart-message" class="cart-message" role="status"></p>
+      </section>
+
+      <aside class="cart-summary">
+        <h2>Összesítés</h2>
+
+        <div class="summary-row">
+          <span>Termékek összesen</span>
+          <strong id="cart-subtotal">0 Ft</strong>
+        </div>
+
+        <div class="summary-row">
+          <span>Szállítási díj</span>
+          <strong class="free-shipping">Ingyenes</strong>
+        </div>
+
+        <div class="summary-total">
+          <span>Fizetendő összesen</span>
+          <strong id="cart-total">0 Ft</strong>
+        </div>
+
+        <a href="checkout.html" id="checkout-button"
+           class="primary-button checkout-button">
+          Tovább a rendeléshez
+        </a>
+
+        <a href="products.html" class="continue-shopping">
+          ← Vásárlás folytatása
+        </a>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 DailyChoice – Tudatos választás, minden nap.</p>
+      <a href="privacy.html">Adatkezelési tájékoztató</a>
+    </div>
+  </footer>
+
+  <script src="js/products.js" defer></script>
+  <script src="js/app.js" defer></script>
+  <script src="js/cart.js" defer></script>
+</body>
+</html>

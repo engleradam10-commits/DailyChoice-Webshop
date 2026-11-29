@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Termékek – DailyChoice</title>
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Fontos: először a termékadatok töltődnek be -->
+    <script src="js/products.js" defer></script>
+    <script src="js/app.js" defer></script>
+</head>
+<body>
+
+    <header class="site-header">
+    <div class="container header-inner">
+        <a href="index.html" class="logo">DailyChoice</a>
+
+        <button class="menu-toggle" id="menu-toggle"
+                aria-label="Menü megnyitása" aria-expanded="false">☰</button>
+
+        <nav class="main-nav" id="main-nav">
+            <a href="index.html">Kezdőlap</a>
+            <a href="products.html" class="active">Termékek</a>
+            <a href="categories.html">Kategóriák</a>
+            <a href="about.html">Rólunk</a>
+            <a href="cart.html">Kosár (<span id="cart-count">0</span>)</a>
+        </nav>
+    </div>
+</header>
+
+    <main class="container products-page">
+        <div class="products-heading">
+            <span class="eyebrow">DAILYCHOICE KÍNÁLAT</span>
+            <h1>Termékeink</h1>
+            <p>Találd meg az életmódodhoz és étrendedhez illő termékeket!</p>
+        </div>
+
+        <section class="product-controls">
+            <div class="filter-field">
+                <label for="product-search">Keresés</label>
+                <input type="search" id="product-search" placeholder="Termék neve vagy leírása...">
+            </div>
+
+            <div class="filter-field">
+                <label for="category-filter">Kategória</label>
+                <select id="category-filter">
+                    <option value="">Összes kategória</option>
+                    <option value="protein">Fehérjeporok</option>
+                    <option value="vitamin">Vitaminok</option>
+                    <option value="creatine">Kreatinok</option>
+                    <option value="snack">Snackek</option>
+                    <option value="special">Speciális étrend</option>
+                </select>
+            </div>
+
+            <div class="filter-field">
+                <label for="sort-filter">Rendezés</label>
+                <select id="sort-filter">
+                    <option value="name-asc">Név szerint (A–Z)</option>
+                    <option value="price-asc">Ár szerint növekvő</option>
+                    <option value="price-desc">Ár szerint csökkenő</option>
+                </select>
+            </div>
+        </section>
+
+        <div class="products-result">
+            <p id="products-count">Termékek betöltése...</p>
+        </div>
+
+        <section class="product-grid" id="product-grid">
+            <!-- A JavaScript ide tölti be a termékkártyákat -->
+        </section>
+
+        <p class="no-products" id="no-products" hidden>
+            Nincs a keresési feltételeknek megfelelő termék.
+        </p>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <div>
+                <a href="index.html" class="logo footer-logo">
+                    <span class="logo-icon">D</span>
+                    <span>Daily<span class="logo-highlight">Choice</span></span>
+                </a>
+                <p>Tudatos választás, minden nap.</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="products.html">Termékek</a>
+                <a href="about.html">Rólunk</a>
+                <a href="privacy.html">Adatkezelési tájékoztató</a>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            © 2026 DailyChoice – Bemutató webshop
+        </div>
+    </footer>
+
+</body>
+</html>
