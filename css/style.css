@@ -2655,3 +2655,92 @@ button, input {
     visibility: visible;
     transform: translate(-50%, 0);
 }
+
+
+/* Termékképek egységes igazítása */
+.product-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: contain;
+    object-position: center;
+    display: block;
+    margin: 0 auto;
+}
+.product-image {
+   background-color: #fff !important;
+}
+
+.home-product-image img {
+    width: 100%;
+    height: 210px;
+    object-fit: contain;
+    object-position: center;
+    display: block;
+    margin: 0 auto;
+}
+
+.home-product-image img {
+    background-color: #fff !important;
+}
+
+.detail-image img {
+    background-color: #fff !important;
+}
+
+
+/* DailyChoice kategóriaképek */
+.categories-grid .category-image {
+    height: 220px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.categories-grid .category-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+    display: block;
+}
+
+.categories-grid .category-image {
+    background-color: #fff !important;
+}
+
+
+/* DailyChoice logó a fejlécben */
+.site-header .logo img {
+    width: 52px;
+    height: 52px;
+    object-fit: contain;
+    display: block;
+}
+
+/* DailyChoice logó a kezdőlapi dekorációban */
+.home-hero-decoration {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.home-hero-decoration img {
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+    object-fit: contain;
+    display: block;
+}
+
+
+/* Rólunk oldal kategóriaképei */
+.about-category-item img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+    object-position: center;
+    display: block;
+    margin: 0 auto 15px;
+}
