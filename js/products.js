@@ -9,7 +9,7 @@ const products = [
         category: "protein",
         description: "Tejsavófehérje-koncentrátum csokoládéízesítéssel, mindennapi fehérjebevitel kiegészítésére.",
         price: 7990,
-        image: "images/products/whey-chocolate.jpg",
+        image: "images/products/whey-chocolate.jfif",
         packageSize: "1000 g",
         servingSize: "30 g",
         kcalPer100g: 390,
